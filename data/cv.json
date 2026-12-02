@@ -8,9 +8,9 @@
     "pdfUrl": "assets/documents/Stutzman_CV.pdf"
   },
   "education": [
-    { "date": "2024–present", "title": "Postdoctoral Research Scientist", "org": "Columbia University", "detail": "Advisor: Bianca Jones Marlin" },
-    { "date": "May 2024", "title": "Ph.D., Genetics & Molecular Biology", "org": "University of North Carolina at Chapel Hill", "detail": "Advisors: Jill M. Dowen & Daniel J. McKay. Thesis: \"Epigenetic Determinants of Heterochromatic 3D Genome Organization\"" },
-    { "date": "June 2018", "title": "B.S., Biological Sciences", "org": "University of Chicago", "detail": "Advisors: Kohta Ikegami & Ivan Moskowitz. Thesis: \"Mitochondrial defects as a candidate molecular mechanism for Lamin A/C-related cardiomyopathy\"" }
+    { "date": "2024–present", "title": "Postdoctoral Research Scientist", "org": "Columbia University", "advisors": "Advisor: Bianca Jones Marlin" },
+    { "date": "May 2024", "title": "Ph.D., Genetics & Molecular Biology", "org": "University of North Carolina at Chapel Hill", "advisors": "Advisors: Jill M. Dowen & Daniel J. McKay", "thesis": "Thesis: \"Epigenetic Determinants of Heterochromatic 3D Genome Organization\"" },
+    { "date": "June 2018", "title": "B.S., Biological Sciences", "org": "University of Chicago", "advisors": "Advisors: Kohta Ikegami & Ivan Moskowitz", "thesis": "Thesis: \"Mitochondrial defects as a candidate molecular mechanism for Lamin A/C-related cardiomyopathy\"" }
   ],
   "grantsAndFellowships": [
     { "date": "2026–2027", "title": "Burroughs Wellcome Fund Ad Hoc", "detail": "Awarded to BlackInSTEMM" },

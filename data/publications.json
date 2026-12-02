@@ -1,71 +1,143 @@
 [
   {
     "title": "Early postpartum development of pup urine preference in mothers",
-    "authors": ["Andreu V", "Sen R", "El Houda Mimouni N", "Lee EJ", "Ferguson D", "Stutzman AV", "Marlin BJ"],
+    "authors": [
+      "Andreu V",
+      "Sen R",
+      "El Houda Mimouni N",
+      "Lee EJ",
+      "Ferguson D",
+      "Stutzman AV",
+      "Marlin BJ"
+    ],
     "journal": "bioRxiv",
     "doi": "10.1101/2025.09.01.673527",
     "year": "2025",
     "type": "Preprint",
-    "tags": ["Behavioral neuroscience", "Intergenerational inheritance", "Mouse"],
-    "plainLanguageSummary": null
+    "tags": [
+      "Behavioral neuroscience",
+      "Intergenerational inheritance",
+      "Mouse"
+    ],
+    "plainLanguageSummary": null,
+    "abstract": "The transition to motherhood involves profound physiological and neural changes, including adaptations in the sensory systems that support infant care. While the olfactory system plays a critical role in guiding maternal behaviors such as pup retrieval and nesting, how olfactory processing itself is reshaped during motherhood remains poorly understood. Here, we show that first-time mothers develop a selective preference for pup urine following parturition and early postpartum care, a preference not observed for other social or neutral odors. Using odor preference assays combined with liquid and gas chromatography-mass spectrometry, we identify specific volatile compounds in pup urine that may contribute to this maternal attraction. Disruption of olfactory input or restriction of contact chemosensation abolished the preference, indicating that both volatile and non-volatile sensory modalities contribute, likely through combined input from the main olfactory epithelium (MOE) and vomeronasal organ (VNO). Notably, this preference is absent in late-pregnant females, in mothers separated from pups at birth, and in virgins cohoused with pups or exposed to pup urine, highlighting that pup urine preference depends on the convergence of internal hormonal signals and external chemosensory cues. These findings reveal a previously unrecognized specificity in maternal olfactory behavior and provide insight into how motherhood modulates the sense of smell to support offspring recognition and care."
   },
   {
     "title": "Cohesin stabilization at promoters and enhancers by common transcription factors and chromatin regulators",
-    "authors": ["Bryan AF", "Justice M", "Stutzman AV", "McKay DJ", "Dowen JM"],
+    "authors": [
+      "Bryan AF",
+      "Justice M",
+      "Stutzman AV",
+      "McKay DJ",
+      "Dowen JM"
+    ],
     "journal": "Epigenetics & Chromatin. 2025 Jun 9;18(1):33",
     "doi": "10.1186/s13072-025-00598-2",
     "pmid": "40490791",
     "pmcid": "PMC12147376",
     "year": "2025",
     "type": "Research article",
-    "tags": ["Genomics", "Cohesin", "Gene regulation"],
-    "plainLanguageSummary": null
+    "tags": [
+      "Genomics",
+      "Cohesin",
+      "Gene regulation"
+    ],
+    "plainLanguageSummary": null,
+    "abstract": "BACKGROUND: Cohesin is a major regulator of three-dimensional genome organization and gene expression. Cohesin associates with DNA and dynamically extrudes a DNA loop, often bringing two cis-regulatory elements physically close together. Extruding cohesin molecules can be stalled or stabilized when they encounter a CTCF insulator protein on DNA, thereby anchoring a DNA loop. However, many enhancer-promoter loops that are bound by cohesin lack CTCF and it is not clear how cohesin is stabilized at or recruited to these sites in the genome. RESULTS: Here, we investigated the localization of cohesin with common chromatin regulators and transcription factors on the mouse embryonic stem cell genome. The SP1 and NFYA transcription factors are ubiquitously expressed proteins known to regulate expression of genes associated with a variety of cellular processes, while WDR5 is a ubiquitous core component of multiple chromatin regulatory complexes. We found that cohesin co-bound promoters and enhancers with WDR5, with SP1, or with NFYA in mESCs. Cohesin physically interacted with and colocalized with WDR5, with SP1, or with NFYA on the same molecule of chromatin. Strikingly, depletion of WDR5, SP1, or NFYA caused a decrease in cohesin binding at shared binding sites, while depletion of cohesin did not alter binding of WDR5, SP1, or NFYA on the genome. CONCLUSIONS: These results indicate that common transcription factors and chromatin regulators stabilize cohesin at specific sites in chromatin and may thereby serve as structural regulators of enhancer-promoter loops via the stabilization of cohesin."
   },
   {
     "title": "Pervasive nuclear envelope ruptures precede ECM signaling and disease onset without activating cGAS-STING in Lamin-cardiomyopathy mice",
-    "authors": ["En A", "Bogireddi H", "Thomas B", "Stutzman AV", "Ikegami S", "LaForest B", "Almakki O", "Pytel P", "Moskowitz IP", "Ikegami K"],
+    "authors": [
+      "En A",
+      "Bogireddi H",
+      "Thomas B",
+      "Stutzman AV",
+      "Ikegami S",
+      "LaForest B",
+      "Almakki O",
+      "Pytel P",
+      "Moskowitz IP",
+      "Ikegami K"
+    ],
     "journal": "Cell Reports. 2024 May 29;43(6):114284",
     "doi": "10.1016/j.celrep.2024.114284",
     "pmid": "38814785",
     "year": "2024",
     "type": "Research article",
-    "tags": ["Cardiomyopathy", "Nuclear envelope", "Mouse"],
-    "plainLanguageSummary": null
+    "tags": [
+      "Cardiomyopathy",
+      "Nuclear envelope",
+      "Mouse"
+    ],
+    "plainLanguageSummary": null,
+    "abstract": "Nuclear envelope (NE) ruptures are emerging observations in Lamin-related dilated cardiomyopathy, an adult-onset disease caused by loss-of-function mutations in Lamin A/C, a nuclear lamina component. Here, we test a prevailing hypothesis that NE ruptures trigger the pathological cGAS-STING cytosolic DNA-sensing pathway using a mouse model of Lamin cardiomyopathy. The reduction of Lamin A/C in cardiomyocytes of adult mice causes pervasive NE ruptures in cardiomyocytes, preceding inflammatory transcription, fibrosis, and fatal dilated cardiomyopathy. NE ruptures are followed by DNA damage accumulation without causing immediate cardiomyocyte death. However, cGAS-STING-dependent inflammatory signaling remains inactive. Deleting cGas or Sting does not rescue cardiomyopathy in the mouse model. The lack of cGAS-STING activation is likely due to the near absence of cGAS expression in adult cardiomyocytes at baseline. Instead, extracellular matrix (ECM) signaling is activated and predicted to initiate pro-inflammatory communication from Lamin-reduced cardiomyocytes to fibroblasts. Our work nominates ECM signaling, not cGAS-STING, as a potential inflammatory contributor in Lamin cardiomyopathy."
   },
   {
     "title": "Heterochromatic 3D genome organization is directed by HP1a- and H3K9-dependent and independent mechanisms",
-    "authors": ["Stutzman AV", "Hill CA", "Armstrong RL", "Gohil R", "Duronio RJ", "Dowen JM", "McKay DJ"],
+    "authors": [
+      "Stutzman AV",
+      "Hill CA",
+      "Armstrong RL",
+      "Gohil R",
+      "Duronio RJ",
+      "Dowen JM",
+      "McKay DJ"
+    ],
     "journal": "Molecular Cell. 2024 Jun 6;84(11):2017-2035.e6",
     "doi": "10.1016/j.molcel.2024.05.002",
     "pmid": "38795706",
     "pmcid": "PMC11185254",
     "year": "2024",
     "type": "Research article",
-    "tags": ["Genomics", "D. melanogaster", "Heterochromatin", "3D genome organization"],
-    "plainLanguageSummary": null
+    "tags": [
+      "Genomics",
+      "D. melanogaster",
+      "Heterochromatin",
+      "3D genome organization"
+    ],
+    "plainLanguageSummary": null,
+    "abstract": "Whether and how histone post-translational modifications and the proteins that bind them drive 3D genome organization remains unanswered. Here, we evaluate the contribution of H3K9-methylated constitutive heterochromatin to 3D genome organization in Drosophila tissues. We find that the predominant organizational feature of wild-type tissues is the segregation of euchromatic chromosome arms from heterochromatic pericentromeres. Reciprocal perturbation of HP1a·H3K9me binding, using a point mutation in the HP1a chromodomain or replacement of the replication-dependent histone H3 with H3K9R mutant histones, revealed that HP1a binding to methylated H3K9 in constitutive heterochromatin is required to limit contact frequency between pericentromeres and chromosome arms and regulate the distance between arm and pericentromeric regions. Surprisingly, the self-association of pericentromeric regions is largely preserved despite the loss of H3K9 methylation and HP1a occupancy. Thus, the HP1a·H3K9 interaction contributes to but does not solely drive the segregation of euchromatin and heterochromatin inside the nucleus."
   },
   {
     "title": "Transcription-independent TFIIIC-bound sites cluster near heterochromatin boundaries within lamina-associated domains in C. elegans",
-    "authors": ["Stutzman AV", "Liang AS", "Beilinson V", "Ikegami K"],
+    "authors": [
+      "Stutzman AV",
+      "Liang AS",
+      "Beilinson V",
+      "Ikegami K"
+    ],
     "journal": "Epigenetics & Chromatin. 2020 Jan 9;13(1):1",
     "doi": "10.1186/s13072-019-0325-2",
     "pmid": "31918747",
     "pmcid": "PMC6950938",
     "year": "2020",
     "type": "Research article",
-    "tags": ["Genomics", "C. elegans", "Transcription"],
-    "plainLanguageSummary": null
+    "tags": [
+      "Genomics",
+      "C. elegans",
+      "Transcription"
+    ],
+    "plainLanguageSummary": null,
+    "abstract": "BACKGROUND: Chromatin organization is central to precise control of gene expression. In various eukaryotic species, domains of pervasive cis-chromatin interactions demarcate functional domains of the genomes. In nematode Caenorhabditis elegans, however, pervasive chromatin contact domains are limited to the dosage-compensated sex chromosome, leaving the principle of C. elegans chromatin organization unclear. Transcription factor III C (TFIIIC) is a basal transcription factor complex for RNA polymerase III, and is implicated in chromatin organization. TFIIIC binding without RNA polymerase III co-occupancy, referred to as extra-TFIIIC binding, has been implicated in insulating active and inactive chromatin domains in yeasts, flies, and mammalian cells. Whether extra-TFIIIC sites are present and contribute to chromatin organization in C. elegans remains unknown. RESULTS: We identified 504 TFIIIC-bound sites absent of RNA polymerase III and TATA-binding protein co-occupancy characteristic of extra-TFIIIC sites in C. elegans embryos. Extra-TFIIIC sites constituted half of all identified TFIIIC binding sites in the genome. Extra-TFIIIC sites formed dense clusters in cis. The clusters of extra-TFIIIC sites were highly over-represented within the distal arm domains of the autosomes that presented a high level of heterochromatin-associated histone H3K9 trimethylation (H3K9me3). Furthermore, extra-TFIIIC clusters were embedded in the lamina-associated domains. Despite the heterochromatin environment of extra-TFIIIC sites, the individual clusters of extra-TFIIIC sites were devoid of and resided near the individual H3K9me3-marked regions. CONCLUSION: Clusters of extra-TFIIIC sites were pervasive in the arm domains of C. elegans autosomes, near the outer boundaries of H3K9me3-marked regions. Given the reported activity of extra-TFIIIC sites in heterochromatin insulation in yeasts, our observation raised the possibility that TFIIIC may also demarcate heterochromatin in C. elegans."
   },
   {
     "title": "Advancements in mapping 3D genome architecture",
-    "authors": ["McKay DJ", "Stutzman AV", "Dowen JM"],
+    "authors": [
+      "McKay DJ",
+      "Stutzman AV",
+      "Dowen JM"
+    ],
     "journal": "Methods. 2020 Jan 1;170:75-81",
     "doi": "10.1016/j.ymeth.2019.06.002",
     "pmid": "31201934",
     "pmcid": "PMC7391055",
     "year": "2020",
     "type": "Review",
-    "tags": ["Review", "Genomics", "3D genome organization"],
+    "tags": [
+      "Review",
+      "Genomics",
+      "3D genome organization"
+    ],
     "plainLanguageSummary": "DNA is non-randomly distributed in the 3-dimensional space of the nucleus. Scientists have historically studied this non-random genome architecture by microscopy-based techniques. With the development of genomics came assays to map genome architecture with DNA-sequence level resolution. This paper reviews those assays and compares the molecular details underlying them. Assays covered: Chromosome Conformation Capture assays (including Hi-C), SPRITE, and Trac-looping."
   }
 ]

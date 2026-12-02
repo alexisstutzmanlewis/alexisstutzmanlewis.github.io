@@ -29,8 +29,10 @@
   }
 
   fetch('data/cv.json').then(r => r.json()).then(cv => {
-    render('education-list', cv.education.map(e =>
-      row(e.date, `${esc(e.title)} — ${esc(e.org)}`, e.detail)).join(''));
+    render('education-list', cv.education.map(e => {
+      const lines = [e.advisors, e.thesis].filter(Boolean).join('<br>');
+      return row(e.date, `${esc(e.title)} — ${esc(e.org)}`, lines);
+    }).join(''));
 
     render('grants-list', cv.grantsAndFellowships.map(g =>
       row(g.date, esc(g.title), g.detail)).join(''));
@@ -58,14 +60,16 @@
       const summary = p.plainLanguageSummary
         ? `<p class="body-copy muted" style="margin-top:10px; font-size:0.88rem;">${esc(p.plainLanguageSummary)}</p>`
         : '';
-      return row(p.year, titleHTML, detail, tags + summary);
+      const abstract = p.abstract
+        ? `<details class="abstract-details"><summary>Abstract</summary><p class="abstract-text">${esc(p.abstract)}</p></details>`
+        : '';
+      return row(p.year, titleHTML, detail, tags + summary + abstract);
     }).join(''));
   });
 
   fetch('data/presentations.json').then(r => r.json()).then(pres => {
     function presRow(p) {
-      const extras = p.authors && p.authors.length > 1 ? ` (with ${p.authors.slice(1).join(', ')})` : '';
-      return row(fmtDate(p.date, p.dateEnd), esc(p.title), `${esc(p.venue)}${extras}`);
+      return row(fmtDate(p.date, p.dateEnd), esc(p.title), esc(p.venue));
     }
     render('oral-list', pres.oral.map(presRow).join(''));
     render('poster-list', pres.posters.map(presRow).join(''));
