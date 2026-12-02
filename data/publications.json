@@ -138,6 +138,7 @@
       "Genomics",
       "3D genome organization"
     ],
-    "plainLanguageSummary": "DNA is non-randomly distributed in the 3-dimensional space of the nucleus. Scientists have historically studied this non-random genome architecture by microscopy-based techniques. With the development of genomics came assays to map genome architecture with DNA-sequence level resolution. This paper reviews those assays and compares the molecular details underlying them. Assays covered: Chromosome Conformation Capture assays (including Hi-C), SPRITE, and Trac-looping."
+    "plainLanguageSummary": null,
+    "abstract": "DNA is non-randomly distributed in the 3-dimensional space of the nucleus. Scientists have historically studied this non-random genome architecture by microscopy-based techniques. With the development of genomics came assays to map genome architecture with DNA-sequence level resolution. This paper reviews those assays and compares the molecular details underlying them. Assays covered: Chromosome Conformation Capture assays (including Hi-C), SPRITE, and Trac-looping."
   }
 ]
