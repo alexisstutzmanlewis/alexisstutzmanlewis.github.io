@@ -20,17 +20,15 @@
 }
 
 /* ============ BLACK IN GENETICS ============ */
-.big-head { display: grid; grid-template-columns: 1fr; gap: 40px; }
-.big-head-left { display: flex; flex-direction: column; align-items: start; gap: 28px; }
+.big-head { display: flex; flex-direction: column; align-items: start; gap: 28px; }
 .big-logo-fig { width: min(52%, 200px); }
 .big-logo-fig img { width: 100%; height: auto; }
-.big-head-right .body-copy { font-size: 1.1rem; }
-.dash-list { list-style: none; margin: 28px 0 0; display: flex; flex-direction: column; gap: 12px; max-width: var(--measure); }
+.big-head .body-copy { font-size: 1.1rem; }
+.dash-list { list-style: none; margin: 0; display: flex; flex-direction: column; gap: 12px; max-width: var(--measure); }
 .dash-list li { position: relative; padding-left: 28px; font-size: 1.02rem; line-height: 1.55; }
 .dash-list li::before { content: ''; position: absolute; left: 0; top: 0.8em; width: 16px; height: 1px; background: var(--accent); }
 @media (min-width: 900px) {
-  .big-head { grid-template-columns: 340px 1fr; gap: 64px; align-items: start; }
-  .big-logo-fig { width: 100%; max-width: 260px; }
+  .big-logo-fig { width: 260px; }
 }
 
 #stemm .block-title > .btn { margin-top: 24px; }
